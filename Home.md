@@ -1,10 +1,10 @@
 
-> ** Welcome to the `repo_p123` wiki  
+> ## Welcome to the `repo_p123` wiki  
 ___
-*** Project p123 (SCD growth). Algorithm repository  
+### Project p123 (SCD growth). Algorithm repository  
   
-**** Analysis Lead: Christina Howitt  
-**** Contributor: Ian Hambleton
+#### **Analysis Lead:** Christina Howitt  
+#### **Contributor:** Ian Hambleton
 ___
 
 We investigate the effects of growth on selected sickle cell disease outcomes. We do this in two ways:
