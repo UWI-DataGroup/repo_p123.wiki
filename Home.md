@@ -1,7 +1,9 @@
->** Welcome to the repo_p123 wiki  
+
+> ** Welcome to the `repo_p123` wiki  
+___
 *** Project p123 (SCD growth). Algorithm repository  
   
-**** Analysis Lead: Christina Howitt 
+**** Analysis Lead: Christina Howitt  
 **** Contributor: Ian Hambleton
 ___
 
