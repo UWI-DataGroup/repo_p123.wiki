@@ -17,7 +17,7 @@ The repository contains the following Stata algorithms:
   
 |Do file|Description|
 |:---|:---|
-|`scdgrowth_001.do`|Does the following:<br> - Load static (demographics) and ht/wt information from the Jamaican cohort study<br> - Merge with WHO, US, and UK growth standards<br> - Create individual-level z-scores based on WHO growth studies<br> - Graphic (men). Growth-chart of WHO standard growth, with SS and AA genotypes overlaid <br> - Graphic. (women). Growth-chart of WHO standard growth, with SS and AA genotypes overlaid.
+|`scdgrowth_001.do`|Does the following:<br> 1. Load static (demographics) and ht/wt information from the Jamaican cohort study<br> 2. Merge with WHO, US, and UK growth standards<br> 3. Create individual-level z-scores based on WHO growth studies<br> 4. Graphic (men). Growth-chart of WHO standard growth, with SS and AA genotypes overlaid <br> 5. Graphic. (women). Growth-chart of WHO standard growth, with SS and AA genotypes overlaid.
 
 ***IMPORTANT***
 There are some obvious Ht and Wt errors. 
